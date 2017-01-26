@@ -1,8 +1,8 @@
 Thesis Studio 1 created an environment where we required to list of possible domains we'd like to work in. The initial process saw us noting down multiple domains on post-its and then grouping them further into clusters which overlapped. 
 
-![image1](https://shhikhasingh.wordpress.com/2016/09/13/domains-and-precedences/img_3682/#main)
-![image2](https://shhikhasingh.wordpress.com/2016/09/13/domains-and-precedences/img_3681/)
-![image3](https://shhikhasingh.wordpress.com/2016/09/13/domains-and-precedences/img_3683/)
+![image1](https://shhikhasingh.files.wordpress.com/2016/09/img_3682.jpg)
+![image2](https://shhikhasingh.files.wordpress.com/2016/09/img_3681.jpg)
+![image3](https://shhikhasingh.files.wordpress.com/2016/09/img_3683.jpg)
 
 ##Grid of 9
 
