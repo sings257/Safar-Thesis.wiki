@@ -1,5 +1,3 @@
-##Thesis Concept Statement 
-
 Tourists with an interest in immersive, local experiences will use this app to inadvertently help solve the root problem of anti-tourism sentiments and the decline of highly-visited areas--overcrowding.  We want to evoke feelings of playfulness and a sense of “smart” tourism in users. They would use this app to be aware of which areas are already too crowded to visit at which times, and be given recommendations for more authentic experiences as replacements for that time slot.
 
 This concept is important to us because we both have a huge interest in immersive, local travel experiences. We live in a city that also deals with overcrowding in certain areas due to tourism, and understand the anti-tourism sentiments that others feel when we visit their cities. 
