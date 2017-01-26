@@ -4,7 +4,7 @@ This is a collaborative effort by Shikha Singh and Raha Ghassemi.
 
 We want this app to evoke the feelings of a “smart and mindful” traveler, and thoughts about the negative effects of mass tourism in the context of current environmental, social, and economic issues.
 
-![Sceenshot](https://drive.google.com/drive/folders/0B4H5MGPqwl_KVWVCN2JMdVdmXzA)
+![Sceenshot](https://drive.google.com/file/d/0B4H5MGPqwl_KRGpJSUZUdHR1TUE/view?usp=sharing)
 
 ###Why is it important to us?
 This concept is important to us because we both have a huge interest in immersive, local travel experiences. We live in a city that also deals with overcrowding in certain areas due to tourism, and understand the anti-tourism sentiments that others feel when we visit their cities. We are inquiring into how cities can be sustainable in order to overcome environmental, economic and social challenges. We are researching on how and why tourism can play an effective role in making cities sustainable. The impact of tourism on the environment and social structures. How they influence the standard of living and lifestyle of local residents. We are trying to understand how local governments and departments can play an efficient role in sustainable efforts. We want to help create more positive feelings towards tourists by increasing the positives (boosting the economy of cities- with a special focus on the small business economy) and decreasing the negatives (overcrowding- which leads to many other problems) of tourism.  
