@@ -1,4 +1,4 @@
-###User1 : Costas
+###User 1 : Costas
 
 He is 25 year old male from Greece.
 Post summer he will be joining Columbia University for his PhD in Physics. 
@@ -25,7 +25,7 @@ She wants to find all the small art galleries in Europe.
 
 She loves tea and wants to try out some interesting flavors in London.
 
-###User3: Mr & Mrs. Peters
+###User 3: Mr & Mrs. Peters
 
 Mr & Mrs. Peters are a couple from Wisconsin, Madison. 
 
